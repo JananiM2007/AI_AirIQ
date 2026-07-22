@@ -1,0 +1,139 @@
+.forecast-card{
+
+    width:90%;
+
+    margin:30px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+
+
+.forecast-card h2{
+
+    text-align:center;
+
+    color:#1976d2;
+
+}
+
+
+
+.forecast-subtitle{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-top:10px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.forecast-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+
+
+.forecast-box{
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+
+
+.forecast-box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.forecast-aqi{
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    margin:15px 0;
+
+}
+
+
+
+.good{
+
+    background:linear-gradient(135deg,#4CAF50,#81C784);
+
+}
+
+
+
+.satisfactory{
+
+    background:linear-gradient(135deg,#8BC34A,#AED581);
+
+}
+
+
+
+.moderate{
+
+    background:linear-gradient(135deg,#FF9800,#FFB74D);
+
+}
+
+
+
+.poor{
+
+    background:linear-gradient(135deg,#F44336,#EF5350);
+
+}
+
+
+
+.severe{
+
+    background:linear-gradient(135deg,#6A1B9A,#8E24AA);
+
+}
+
+
+
+@media(max-width:768px){
+
+.forecast-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}

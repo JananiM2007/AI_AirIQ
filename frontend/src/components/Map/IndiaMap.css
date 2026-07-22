@@ -1,0 +1,20 @@
+.india-map-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #111;
+}
+
+.leaflet-container {
+    background: #111;
+}
+
+.leaflet-control-attribution {
+    display: none;
+}
+
+.leaflet-control-container {
+    z-index: 400;
+}

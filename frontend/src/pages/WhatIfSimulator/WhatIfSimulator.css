@@ -1,0 +1,73 @@
+.simulator-page{
+
+    min-height:100vh;
+
+    background:#f4f7fb;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.simulator-card{
+
+    width:700px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+.simulator-card h1{
+
+    color:#1976d2;
+
+    margin-bottom:20px;
+
+}
+
+.simulator-card p{
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+.coming-soon{
+
+    margin-top:40px;
+
+    background:#eef5ff;
+
+    padding:35px;
+
+    border-radius:18px;
+
+}
+
+.coming-soon h2{
+
+    color:#1565c0;
+
+    margin:15px 0;
+
+}
+
+.coming-soon p{
+
+    color:#555;
+
+}

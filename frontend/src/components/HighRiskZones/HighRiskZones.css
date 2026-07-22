@@ -1,0 +1,107 @@
+.risk-container{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    margin-top:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+
+}
+
+.risk-container h2{
+
+    color:#1f2937;
+
+    margin-bottom:20px;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#f5f7fa;
+
+    color:#374151;
+
+    padding:16px;
+
+    text-align:left;
+
+    border-bottom:2px solid #e5e7eb;
+
+}
+
+td{
+
+    padding:16px;
+
+    border-bottom:1px solid #e5e7eb;
+
+    color:#374151;
+
+}
+
+tr{
+
+    transition:0.3s;
+
+}
+
+tr:hover{
+
+    background:#f9fafb;
+
+}
+
+/* AQI Status */
+
+.good{
+
+    color:#1b5e20;
+
+    font-weight:800;
+
+}
+
+.satisfactory{
+
+    color:#2e7d32;
+
+    font-weight:800;
+
+}
+
+.moderate{
+
+    color:#ef6c00;
+
+    font-weight:800;
+
+}
+
+.poor{
+
+    color:#d32f2f;
+
+    font-weight:800;
+
+}
+
+.severe{
+
+    color:#8b0000;
+
+    font-weight:700;
+
+}

@@ -1,0 +1,128 @@
+.trend-card{
+
+    width:90%;
+
+    margin:30px auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0px 10px 25px rgba(0,0,0,0.12);
+
+    transition:0.3s;
+
+}
+
+
+.trend-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0px 15px 35px rgba(0,0,0,0.15);
+
+}
+
+
+.trend-card canvas{
+
+    height:350px !important;
+
+}
+
+
+
+/* Chart Heading */
+
+.trend-card h2{
+
+    text-align:center;
+
+    color:#1565c0;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Optional Summary */
+
+.trend-summary{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    margin-top:20px;
+
+    gap:20px;
+
+}
+
+
+.summary-box{
+
+    flex:1;
+
+    background:#f5f9ff;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    text-align:center;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+
+}
+
+
+.summary-box h3{
+
+    color:#1976d2;
+
+    margin-bottom:8px;
+
+}
+
+
+.summary-box p{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:#333;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.trend-card{
+
+    width:95%;
+
+    padding:18px;
+
+}
+
+.trend-card canvas{
+
+    height:280px !important;
+
+}
+
+.trend-summary{
+
+    flex-direction:column;
+
+}
+
+}

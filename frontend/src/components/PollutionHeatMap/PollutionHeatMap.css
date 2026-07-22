@@ -1,0 +1,125 @@
+.heatmap-container{
+
+    background:white;
+
+    margin-top:35px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0px 10px 25px rgba(0,0,0,.12);
+
+}
+
+.heatmap-container h2{
+
+    color:#1f2937;
+
+}
+
+.heatmap-container p{
+
+    color:#666;
+
+    margin-bottom:20px;
+
+}
+
+.heatmap{
+
+    height:520px;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+}
+
+.legend{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-top:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.legend div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-weight:600;
+
+}
+
+.legend span{
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    display:inline-block;
+
+}
+
+.legend .green{
+
+    background:#2e7d32;
+
+}
+
+.legend .yellow{
+
+    background:#fbc02d;
+
+}
+
+.legend .orange{
+
+    background:#ef6c00;
+
+}
+
+.legend .red{
+
+    background:#d32f2f;
+
+}
+
+.legend .legend-dot{
+
+    display:inline-block;
+
+}
+
+.leaflet-popup-content h3{
+
+    margin-bottom:8px;
+
+    color:#1976d2;
+
+}
+
+.leaflet-popup-content ul{
+
+    padding-left:18px;
+
+}
+
+.leaflet-popup-content p{
+
+    margin:6px 0;
+
+}

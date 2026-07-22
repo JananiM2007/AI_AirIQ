@@ -1,0 +1,81 @@
+.recommendation-section{
+
+    margin-top:40px;
+
+}
+
+.recommendation-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+.recommendation-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.recommendation-card h3{
+
+    color:#0d47a1;
+
+}
+
+.aqi-values{
+
+    font-size:34px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin:20px 0;
+
+}
+
+.before{
+
+    color:#e53935;
+
+    font-weight:bold;
+
+}
+
+.after{
+
+    color:#2e7d32;
+
+    font-weight:bold;
+
+}
+
+.difference{
+
+    background:#e8f5e9;
+
+    color:#2e7d32;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
