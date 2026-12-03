@@ -22,7 +22,7 @@ AI-powered Urban Air Quality Intelligence Platform for Smart City Intervention.
 
 ## Team
 
-- Haripriya
-- Sanmati
-- Lathiga
-- Janani
+- Haripriya VH
+- Sanmati M
+- Lathiga D
+- Janani M
